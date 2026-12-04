@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+reports/
+allure-results/
+allure-report/
+screenshots/
+videos/
+traces/
+.DS_Store
